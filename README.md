@@ -47,16 +47,16 @@ cd UppBootstrap
 ### 3. Bootstrap from Existing Local Repository
 ```bash
 # Point to your local U++ source tree:
-./bootstrap.sh --upp-root /path/to/ai-upp
+./bootstrap.sh --upp-root /path/to/upp-root
 ```
 
 ### Windows (PowerShell or CMD)
 
 ```powershell
 # PowerShell:
-.\bootstrap.ps1 -UppRoot C:\Dev\ai-upp
+.\bootstrap.ps1 -UppRoot C:\Dev\upp-root
 # Or CMD:
-bootstrap.cmd --upp-root C:\Dev\ai-upp
+bootstrap.cmd --upp-root C:\Dev\upp-root
 ```
 
 ---

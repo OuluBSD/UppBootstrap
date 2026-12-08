@@ -515,7 +515,6 @@ int main(int argc, char* argv[]) {
     if (upp_root.empty()) {
         if (DirectoryExists("uppsrc")) upp_root = ".";
         else if (DirectoryExists("../uppsrc")) upp_root = "..";
-        else if (DirectoryExists("../ai-upp/uppsrc")) upp_root = "../ai-upp";
         else if (DirectoryExists(JoinPath(JoinPath(GetHomeDirectory(), "upp"), "uppsrc"))) upp_root = JoinPath(GetHomeDirectory(), "upp");
     }
 
