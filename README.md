@@ -8,7 +8,7 @@ UppBootstrap  <--  AdvancedBuilder (UppBuilder)  <--  BazaarCore  <--  IDE (DevE
 ```
 1. **`UppBootstrap`** (this repo) — Zero-dependency toolchain bootstrap (`umk` compiler & build methods).
 2. **`AdvancedBuilder` (`UppBuilder`)** — Meta-builder with the 3-pillar bridge, deterministic config keys, and assembly chaining.
-3. **`BazaarCore`** — Foundation assembly (`patched-uppsrc`), single amalgamated `Core/Ext`, and Tier 3 packages (`Docking`, `Terminal`, `Manager`...).
+3. **`BazaarCore`** — Foundation assembly (`staged/uppsrc`), single amalgamated `Core/Ext`, and Tier 3 packages (`Docking`, `Terminal`, `Manager`...).
 4. **`IDE` (`DevEnv`)** — Modular developer environment application built on top of `BazaarCore` via `UppBuilder`.
 
 ---
