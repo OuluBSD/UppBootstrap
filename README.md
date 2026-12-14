@@ -1,5 +1,7 @@
 # UppBootstrap
 
+> Part of the OuluBSD U++ ecosystem. For an overview of all repositories and how they depend on each other, see [OuluBSD/Map](https://github.com/OuluBSD/Map).
+
 **Zero-dependency U++ `umk` bootstrap toolchain for all system toolchains and shells.**
 
 Part of the **OuluBSD U++ Modularization Architecture**:
